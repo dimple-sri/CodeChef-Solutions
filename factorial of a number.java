@@ -47,8 +47,6 @@ class Factorial {
                            + obj.factorial(num));
     }
 }
-/* Using BigInteger Approach */
-
 import java.math.BigInteger;
 
 public class Geeks {
