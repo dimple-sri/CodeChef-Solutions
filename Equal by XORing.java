@@ -8,7 +8,6 @@ class Codechef {
         
         String line = br.readLine();
         if (line == null) return;
-        
         int T = Integer.parseInt(line.trim());
         StringBuilder sb = new StringBuilder();
         
